@@ -1,9 +1,10 @@
-const express = require("express"); 
+const express = require("express");
 
-const app = express(); 
+const app = express();
 
-app.use(express.json()); 
+app.use(express.json());
 
-app.listen(3000, () => {
-  console.log("Server Running At http://localhost:3000");
+const PORT = Number(process.env.PORT) || 3000;
+app.listen(PORT, () => {
+  console.log(`Server Running At http://localhost:${PORT}`);
 });
